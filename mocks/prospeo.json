@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Jane Doe",
+    "title": "VP of Engineering",
+    "linkedinUrl": "https://linkedin.com/in/janedoe123",
+    "companyDomain": "competitor1.com",
+    "email": "jane.doe@competitor1.com"
+  },
+  {
+    "name": "John Smith",
+    "title": "CTO",
+    "linkedinUrl": "https://linkedin.com/in/johnsmith456",
+    "companyDomain": "lookalike2.io",
+    "email": "john.s@lookalike2.io"
+  }
+]
